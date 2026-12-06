@@ -1,9 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Harshita Dubey, B.Tech graduate in AI & Data Science.">
+  <title>Harshita Dubey | AI & Data Science</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --text: #1f2933;
+      --accent: #2f6fed;   /* isko apni pasand ke rang se badal sakti hai */
+      --muted: #6b7280;
+      --line: #e5e7eb;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 16px 64px;
+    }
+
+    header { padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+    h1 { margin: 0 0 8px; font-size: 2.2rem; }
+    header p { margin: 0 0 16px; font-size: 1.05rem; }
+
+    .links a {
+      display: inline-block;
+      margin: 0 8px 8px 0;
+      padding: 6px 14px;
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .links a:hover { background: var(--accent); color: #fff; }
+
+    section { margin-top: 40px; }
+    h2 {
+      margin: 0 0 16px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--accent);
+      color: var(--accent);
+      font-size: 1.4rem;
+    }
+    h3 { margin: 20px 0 4px; font-size: 1.05rem; }
+    p  { margin: 4px 0 8px; }
+    section p a { font-weight: 600; }
+    a  { color: var(--accent); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+
 <header>
   <h1>Harshita Dubey</h1>
   <p>B.Tech graduate in AI & Data Science. I build end-to-end machine learning solutions in multimodal emotion recognition, medical image analysis and predictive analytics.</p>
-  <a href="https://github.com/harshitadubey7">GitHub</a> |
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a> |
-  <a href="mailto:harshitadubey020@gmail.com">Email</a>
+  <div class="links">
+    <a href="https://github.com/harshitadubey7">GitHub</a>
+    <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>
+    <a href="mailto:harshitadubey020@gmail.com">Email</a>
+  </div>
 </header>
 
 <section id="education">
@@ -19,12 +82,12 @@
   <h3>MMEF-Net: Multimodal Emotion Feature Network with Contextual Enrichment and Dynamic Modality Weighting</h3>
   <p>International Journal For Multidisciplinary Research (IJFMR), Vol. 8, Issue 3, May-June 2026.
   A deep learning framework that adaptively weights audio and visual features for more robust emotion detection.</p>
-  <a href="PASTE-PAPER-LINK-HERE">Read paper</a>
+  <p><a href="PASTE-PAPER-LINK-HERE">Read paper</a></p>
 
   <h3>Ensemble Deep Learning and Efficient Net for Diagnosis of Diabetic Retinopathy</h3>
   <p>International Journal of Engineering Applied Science and Management (IJEASM), Vol. 7, Issue 5, May 2026.
   Co-authors: Dr. Dipti Chauhan, Mohit Kadwal. Deep learning models for early detection and classification of diabetic retinopathy from retinal images.</p>
-  <a href="https://www.ijeasm.com/PublishedPaper/7Vol/Issue5/2026IJEASM520263407-ab9a24f1-79f3-4d81-bc53-72077b0cc81d35547.pdf">Read paper</a>
+  <p><a href="https://www.ijeasm.com/PublishedPaper/7Vol/Issue5/2026IJEASM520263407-ab9a24f1-79f3-4d81-bc53-72077b0cc81d35547.pdf">Read paper</a></p>
 </section>
 
 <section id="projects">
@@ -32,15 +95,15 @@
 
   <h3>Diabetic Retinopathy Detection</h3>
   <p>CNN-based model that classifies retinal fundus images as healthy or diabetic and detects severity stages, trained on the APTOS 2019 Kaggle dataset. Reached 80-85% accuracy using image preprocessing and augmentation.</p>
-  <a href="PASTE-GITHUB-LINK">GitHub</a>
+  <p><a href="PASTE-GITHUB-LINK">GitHub</a></p>
 
   <h3>Abalone Age Prediction</h3>
   <p>Non-destructive age prediction using an ensemble of Neural Network, Random Forest, XGBoost, SVR and Ridge/Lasso. Best result: MAE 1.31 rings, R² 0.89, with predictions 1000x faster than manual methods.</p>
-  <a href="PASTE-GITHUB-LINK">GitHub</a>
+  <p><a href="PASTE-GITHUB-LINK">GitHub</a></p>
 
   <h3>Multimodal Emotion Recognition</h3>
   <p>Fused facial expressions (custom CNN with CBAM attention) and speech audio (fine-tuned Wav2Vec2) to classify 7 emotions. Evaluated on RAF-DB and TESS with accuracy and weighted F1-score.</p>
-  <a href="PASTE-GITHUB-LINK">GitHub</a>
+  <p><a href="PASTE-GITHUB-LINK">GitHub</a></p>
 </section>
 
 <section id="experience">
@@ -71,3 +134,6 @@
   <h2>Blog</h2>
   <p>Coming soon</p>
 </section>
+
+</body>
+</html>
