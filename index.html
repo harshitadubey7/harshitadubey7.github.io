@@ -55,17 +55,34 @@
     a  { color: var(--accent); }
     ul { padding-left: 20px; }
     li { margin-bottom: 6px; }
+    .hero { display: flex; align-items: center; gap: 24px; }
+.hero img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent);
+  flex-shrink: 0;
+}
+@media (max-width: 560px) {
+  .hero { flex-direction: column; align-items: flex-start; }
+}
   </style>
 </head>
 <body>
 
 <header>
-  <h1>Harshita Dubey</h1>
-  <p>B.Tech graduate in AI & Data Science. I build end-to-end machine learning solutions in multimodal emotion recognition, medical image analysis and predictive analytics.</p>
-  <div class="links">
-    <a href="https://github.com/harshitadubey7">GitHub</a>
-    <a href="https://www.linkedin.com/in/harshita-dubey-a485473b9">LinkedIn</a>
-    <a href="mailto:harshitadubey020@gmail.com">Email</a>
+  <div class="hero">
+    <img src="profile.jpg" alt="Harshita Dubey">
+    <div>
+      <h1>Harshita Dubey</h1>
+      <p>B.Tech graduate in AI & Data Science. I build end-to-end machine learning solutions in multimodal emotion recognition, medical image analysis and predictive analytics.</p>
+      <div class="links">
+        <a href="https://github.com/harshitadubey7">GitHub</a>
+        <a href="https://www.linkedin.com/in/harshita-dubey-a485473b9">LinkedIn</a>
+        <a href="mailto:harshitadubey020@gmail.com">Email</a>
+      </div>
+    </div>
   </div>
 </header>
 
