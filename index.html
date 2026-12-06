@@ -9,7 +9,7 @@
     :root {
       --bg: #fafafa;
       --text: #1f2933;
-      --accent: #2f6fed;   /* isko apni pasand ke rang se badal sakti hai */
+      --accent: #2f6fed;
       --muted: #6b7280;
       --line: #e5e7eb;
     }
@@ -29,6 +29,16 @@
     header { padding-bottom: 24px; border-bottom: 1px solid var(--line); }
     h1 { margin: 0 0 8px; font-size: 2.2rem; }
     header p { margin: 0 0 16px; font-size: 1.05rem; }
+
+    .hero { display: flex; align-items: center; gap: 24px; }
+    .hero img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--accent);
+      flex-shrink: 0;
+    }
 
     .links a {
       display: inline-block;
@@ -55,18 +65,10 @@
     a  { color: var(--accent); }
     ul { padding-left: 20px; }
     li { margin-bottom: 6px; }
-    .hero { display: flex; align-items: center; gap: 24px; }
-.hero img {
-  width: 130px;
-  height: 130px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid var(--accent);
-  flex-shrink: 0;
-}
-@media (max-width: 560px) {
-  .hero { flex-direction: column; align-items: flex-start; }
-}
+
+    @media (max-width: 560px) {
+      .hero { flex-direction: column; align-items: flex-start; }
+    }
   </style>
 </head>
 <body>
